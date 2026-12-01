@@ -52,6 +52,6 @@ For more info, here is my CV: [**English**](https://cs.famaf.unc.edu.ar/~rfervar
 
 * Team Leader (Arg. side) of the group [Theory of Structured Data](https://sites.google.com/view/theoryofstructureddata-sinfin/) in the [LIA SINFIN](http://www.irp-sinfin.org).
 
-* Member of the Logics, Interaction and Intelligent Systems [(LIIS) group](http://liis.famaf.unc.edu.ar/), at FAMAF-UNC (Argentina).
+* Member of the Logics, Interaction and Intelligent Systems [(LIIS) group](https://liisgroup.github.io/), at FAMAF-UNC (Argentina).
 
 * PC member of: [LICS 2027](https://lics.siglog.org/lics27/), [ReacTS 2026](https://reacts-workshop.github.io/2026/), [IJCAI 2026](https://2026.ijcai.org/), [AAMAS 2026](https://cyprusconferences.org/aamas2026/)...
