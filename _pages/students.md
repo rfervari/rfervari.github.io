@@ -27,9 +27,6 @@ I am always looking for motivated candidates. Please send me an email if you are
 * Nicolás Cagliero (2026-ongoing).
 >*An Algebraic Approach for Knowing How to Execute a Plan (FAMAF-UNC, Argentina).*
 
-* Lucia Lotumolo (2026-ongoing). 
->*Automated Tools for Knowing-How Reasoning (FAMAF-UNC, Argentina).*
-
 ***
 ### <span style="color:darkblue">Former Students</span>
 **Postdocs:**
@@ -43,6 +40,9 @@ I am always looking for motivated candidates. Please send me an email if you are
 
 
 **Master/UGrad Students:**
+
+* Lucia Lotumolo (2026). 
+>*Automation and Optimization of Knowing-How Reasoning (FAMAF-UNC, Argentina).*
 
 * Antonio Mondejar (2025). 
 >*Computational Aspects of Bisimulation for a Knowing How Logic (FAMAF-UNC, Argentina).*
