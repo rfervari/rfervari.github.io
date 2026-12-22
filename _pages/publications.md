@@ -15,7 +15,7 @@ nav: true
 ***
 ### <span style="color:darkblue">2027.</span>
 
-* B. Icard, G, Bourgne, **R. Fervari**, J. Bonnaventure and J-G. Ganascia. [**Acting on False Beliefs: Decision Failure, Observability and Revision.**](https://cs.famaf.unc.edu.ar/~rfervari/files/papers/2027-aamas.pdf) 
+* B. Icard, G. Bourgne, **R. Fervari**, J. Bonnaventure and J-G. Ganascia. [**Acting on False Beliefs: Decision Failure, Observability and Revision.**](https://cs.famaf.unc.edu.ar/~rfervari/files/papers/2027-aamas.pdf) 
 >*In Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027), to appear, ACM 2027.*
 
 ### <span style="color:darkblue">2026.</span>
